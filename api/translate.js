@@ -3,7 +3,7 @@
 // impose le modèle et plafonne la taille des requêtes (protège la clé API et le budget).
 const ALLOWED_ORIGINS = ['https://harleywallbanger.github.io'];
 const MODEL = 'claude-sonnet-4-6';
-const MAX_TOKENS = 1000;
+const MAX_TOKENS = 2000;
 const MAX_PROMPT_CHARS = 8000;
 
 module.exports = async function handler(req, res) {
